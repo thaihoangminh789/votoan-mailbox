@@ -1,0 +1,16 @@
+{
+  "name": "votoan-mailbox",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vở toán — hộp thư riêng của thầy cô (bài tập, lớp học) trong tài khoản Cloudflare của chính thầy cô.",
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.176.0" },
+  "cloudflare": {
+    "label": "votoan-mailbox",
+    "products": ["Workers", "D1"],
+    "bindings": {
+      "DB": { "description": "Kho dữ liệu của lớp (bài tập, bài làm của học sinh). Giữ nguyên tên." }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  // Vở toán — the teacher's own mailbox. Made by Cloudflare's "Deploy" button: the database below is created for you.
+  "name": "votoan-mailbox",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // no database id: Cloudflare makes the database at the first deploy (automatic provisioning, wrangler 4.45+);
+  // the name is the Deploy page's default (letters, numbers, - only: Cloudflare refused 'Vở toán — …')
+  "d1_databases": [
+    { "binding": "DB", "database_name": "votoan-mailbox" }
+  ]
+}
